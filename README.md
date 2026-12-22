@@ -1,6 +1,6 @@
-# Skills
+# Skills (no tags)
 
-A personal fork of [mattpocock/skills](https://github.com/mattpocock/skills), trimmed to the set I actually use.
+The label-free variant of [sandwichlegend/skills](https://github.com/sandwichlegend/skills), my fork of [mattpocock/skills](https://github.com/mattpocock/skills).
 
 ## What's different from upstream
 
@@ -11,21 +11,29 @@ A personal fork of [mattpocock/skills](https://github.com/mattpocock/skills), tr
 
 The rules behind these changes, and how to sync with upstream, are in [AGENTS.md](./AGENTS.md).
 
+## Variants
+
+This repo never touches issue-tracker labels. [skills](https://github.com/sandwichlegend/skills) is the same set with them. Install one or the other in a project, not both: the skill names are identical.
+
 ## Install into a project
 
 From the target repo:
 
 ```bash
-npx skills@latest add sandwichlegend/skills
+npx skills@latest add sandwichlegend/skills-no-tags
 ```
 
 The picker groups skills under **Engineering**, **Productivity**, **GTM** and **CI**; toggling a group selects the whole bucket. To take everything non-interactively:
 
 ```bash
-npx skills@latest add sandwichlegend/skills --skill '*' --agent claude-code -y
+npx skills@latest add sandwichlegend/skills-no-tags --skill '*' --agent claude-code -y
 ```
 
 Then run `/setup-matt-pocock-skills` once per repo to wire up the issue tracker and docs location.
+
+## Global agent instructions
+
+[`global/`](./global/) is a copy from [skills](https://github.com/sandwichlegend/skills). Edit and link it there.
 
 ## Skills
 

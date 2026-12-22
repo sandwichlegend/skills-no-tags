@@ -1,10 +1,12 @@
 # AGENTS.md
 
-A personal fork of [mattpocock/skills](https://github.com/mattpocock/skills) (git remote `upstream`). It tracks upstream except for the **deviations** below; hold every skill edit to them.
+The label-free variant of [sandwichlegend/skills](https://github.com/sandwichlegend/skills) (git remote `skills`), itself a fork of `mattpocock/skills`. Its only **deviation** from `skills` is "Titles, never labels" below. Make every other change in `skills` and merge it here.
 
 ## Layout
 
 Four buckets ship: `skills/engineering/` (code work), `skills/productivity/` (non-code workflow), `skills/gtm/` (go-to-market) and `skills/ci/` (pull-request automation). `gtm` and `ci` are fork-only, with no upstream counterpart. Upstream's other buckets, `docs/`, changesets, release workflow and package manifests stay out.
+
+`global/AGENTS.md` is the user's personal instructions for every project, symlinked into each agent's config by `global/link.sh`. It is not about this repo.
 
 Adding, moving or removing a skill touches four registrations:
 
@@ -25,4 +27,4 @@ On Linear a spec is a project **milestone** and its tickets are issues attached 
 
 ## Upstream sync
 
-When pulling `mattpocock/skills` changes into this fork, follow [.agents/upstream-sync.md](.agents/upstream-sync.md).
+When pulling `skills` changes into this repo, follow [.agents/upstream-sync.md](.agents/upstream-sync.md).
